@@ -1,13 +1,14 @@
 Welcome to the wiki!
-#  DnD Char-gen*# 
+#  DnD Char-gen
 
 The intent of this project is to make a minimalistic DnD Character Generator. As there are many existing tools out there all-ready, this generators aim is to streamline the character building process and to minimize the information overflow to ease the process of creating characters, especially for new players.
 
-#Group#
+# Group
 [Trym Staurheim](https://github.com/Nosp1)
+
 [Kevin Antonio Rateni Iatauro](https://github.com/WalkingPizza)
 
-#Rough development path#
+# Rough development path
 1.	Create a rough outline of all aspects that go into creating a character. (done)
 2.	Create the command-line interface. (complete, can currently make simple characters)
 3.	Set up GitHub repository that will enable people to contribute. (done)
