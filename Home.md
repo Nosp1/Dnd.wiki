@@ -1,4 +1,5 @@
 Welcome to the wiki!
+This is a project for one of the courses at the University of Agder (Uia) due Spring 2019. 
 #  DnD Char-gen
 
 The intent of this project is to make a minimalistic DnD Character Generator. As there are many existing tools out there all-ready, this generators aim is to streamline the character building process and to minimize the information overflow to ease the process of creating characters, especially for new players.
