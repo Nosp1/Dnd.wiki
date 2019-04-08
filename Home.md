@@ -11,9 +11,13 @@ The intent of this project is to make a minimalistic DnD Character Generator. As
 # Rough development path
 1.	Create a rough outline of all aspects that go into creating a character. (done)
 2.	Create the command-line interface. (complete, can currently make simple characters)
-3.	Set up GitHub repository that will enable people to contribute. (done)
-4.	Research the appropriate licensing: As DnD is under the OGL. Open-gaming-license.
-5.	Further develop the CLI to further incorporate DnD features.
+3.	Set up a GitHub repository that will enable people to contribute. (done)
+4.      Create a Gui for a nicer experience, while creating your character. (in the works)
+5       Add simple translation file to enable people to easily translate the project from the native language
+        English. (in the works. Will support Italian and English natively.)
+6.	Research the appropriate licensing: As DnD is under the OGL. Open-gaming-license. (being researched)
+7.	Further, develop the CLI to further incorporate DnD Features. On top of that list is a Random Background 
+        Story for your character. (Being researched)
 
 
 If time: 
