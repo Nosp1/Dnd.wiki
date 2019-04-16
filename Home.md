@@ -24,5 +24,31 @@ The intent of this project is to make a minimalistic DnD Character Generator. As
 If time: 
 As there already exists many open source projects on DnD there are potential for cooperation with other projects – the CLI already incorporates a simple random-roll generator to generate the characters stats. Furthermore, it could be interesting to connect the interface to currently established API´s for easier data handling of dnd rules and content.     
 
+# Installations
+1. If you do not have Java installed, download it [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html)
+
+2. Install Git Bash, see how [here](https://hackernoon.com/install-git-on-mac-a884f0c9d32c) for Mac and Windows 10 [here](https://liveoncode.com/installing-gitbash-on-windows-10/)
+
+3. Open Terminal
+for Mac: press cmd + space and search for terminal then press enter. A small window should open.
+for Windows: After installing git bash you can right click on your Desktop and press Git Bash here, or press the start button followed by search, and search for git bash.
+
+4. Create or go to desired folder where you want the program to be stored locally. for example C/programfiles/here
+
+5. Navigate with cmd (on mac) or git bash shell on Windows to the same directory.
+
+6. In console type cd <path to directory> for example cd go/src/github.com/Nosp1/IS-123/dnd/.
+
+7. In the desired directory type in console git clone https://github.com/Nosp1/Dnd/. To clone this repository.
+
+8. You should now have all the files. 
+
+9. In console type ls -l to list all files. If you do not see a Main.java file you are in the wrong directory. If you see a Src folder. type cd Src to navigate to it. 
+
+10. Type javac main.java to compile the program
+
+11. Type java main to run it.
+
+12. Your Terminal should now become the characther creator.  
 
        
