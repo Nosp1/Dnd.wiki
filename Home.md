@@ -37,17 +37,18 @@ for Windows: After installing git bash you can right click on your Desktop and p
 
 5. Navigate with cmd (on mac) or git bash shell on Windows to the same directory.
 
-6. In console type cd <path to directory> for example cd go/src/github.com/Nosp1/IS-123/dnd/.
+6. In console **type cd <path to directory>** 
+_for example cd go/src/github.com/Nosp1/IS-123/dnd/._
 
-7. In the desired directory type in console git clone https://github.com/Nosp1/Dnd/. To clone this repository.
+7. In the desired directory **type in console git clone https://github.com/Nosp1/Dnd/**. To clone this repository.
 
 8. You should now have all the files. 
 
-9. In console type ls -l to list all files. If you do not see a Main.java file you are in the wrong directory. If you see a Src folder. type cd Src to navigate to it. 
+9. In console type **ls -l to list all files.** If you do not see a Main.java file you are in the wrong directory. If you see a Src folder listed. type **cd Src to navigate to it**. If you do not see a Src folder, you should see A folder called DnD/. Type **cd Dnd/src/ to navigate to src**.  
 
-10. Type javac main.java to compile the program
+10. Type **javac main.java** to compile the program
 
-11. Type java main to run it.
+11. Type **java main to run it**.
 
 12. Your Terminal should now become the characther creator.  
 
