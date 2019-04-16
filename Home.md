@@ -30,10 +30,11 @@ As there already exists many open source projects on DnD there are potential for
 2. Install Git Bash, see how [here](https://hackernoon.com/install-git-on-mac-a884f0c9d32c) for Mac and Windows 10 [here](https://liveoncode.com/installing-gitbash-on-windows-10/)
 
 3. Open Terminal
-for Mac: press cmd + space and search for terminal then press enter. A small window should open.
-for Windows: After installing git bash you can right click on your Desktop and press Git Bash here, or press the start button followed by search, and search for git bash.
+For Mac: press cmd + space and search for terminal then press enter. A small window should open.
 
-4. Create or go to desired folder where you want the program to be stored locally. for example C/programfiles/here
+For Windows: After installing git bash you can right click on your Desktop and press Git Bash here, or press the start button followed by search, and search for git bash.
+
+4. Create or go to the desired folder where you want the program to be stored locally. For example, C/programfiles/here
 
 5. Navigate with cmd (on mac) or git bash shell on Windows to the same directory.
 
@@ -50,6 +51,6 @@ _for example cd go/src/github.com/Nosp1/IS-123/dnd/._
 
 11. Type **java main to run it**.
 
-12. Your Terminal should now become the characther creator.  
+12. Your Terminal should now become the character creator.  
 
        
