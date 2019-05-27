@@ -41,7 +41,7 @@ For Windows: After installing git bash you can right click on your Desktop and p
 6. In console **type cd <path to directory>** 
 _for example cd go/src/github.com/Nosp1/IS-123/dnd/._
 
-7. In the desired directory **type in console git clone https://github.com/Nosp1/Dnd/**. To clone this repository.
+7. In the desired directory **type in console: git clone https://github.com/Nosp1/Dnd/**. To clone this repository.
 
 8. You should now have all the files. 
 
