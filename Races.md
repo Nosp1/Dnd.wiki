@@ -26,7 +26,7 @@ Skill | Variation
 ------|----------
 Dexterity | +2
 
-Elves have a maximum age of **750** years.
+Elves have a maximum age of **700** years.
 
 ## Gnome
 
@@ -74,7 +74,7 @@ Intelligence | +1
 Wisdom | +1
 Charisma | +1
 
-Humans have a maximum age of **80** years.
+Humans have a maximum age of **100** years.
 
 ## Tiefling
 
@@ -83,4 +83,4 @@ Skill | Variation
 Intelligence | +1
 Charisma | +2
 
-Tieflings have a maximum age of **80** years.
+Tieflings have a maximum age of **110** years.
