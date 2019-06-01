@@ -20,7 +20,8 @@ The intent of this project is to make a minimalistic DnD Character Generator. As
         Story for your character. (Being researched, scheduled for Summer 2019)
 
 
- 
+# Future improvements:
+If you want to know whats currently being worked on, check it out [here](https://github.com/Nosp1/Dnd/projects) 
 
  
 
