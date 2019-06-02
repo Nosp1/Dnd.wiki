@@ -4,7 +4,8 @@ We are two students at the University of Agder who have come together to deliver
 #  StoryTeller
 
 The intent of this project is to make a minimalistic DnD Character Generator. As there are many existing tools out there all-ready, this generators aim is to streamline the character building process and to minimize the information overflow to ease the process of creating characters, especially for new players.
-
+# New To DnD?
+If you are new to the Roleplaying games genre we suggest to read about it [here](https://www.dndbeyond.com/sources/basic-rules/introduction), and potentially check out the great community over at [reddit](https://www.reddit.com/r/dndnext/)
 # Group
 [Trym Staurheim](https://github.com/Nosp1) is a first-year student in information-systems at the University of Agder.
 
