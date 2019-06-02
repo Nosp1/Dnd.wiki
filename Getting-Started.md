@@ -13,7 +13,8 @@ and for Windows 10 [here.](https://liveoncode.com/installing-gitbash-on-windows-
 ### 3. Cloning the repository:
 1. Open Terminal For Mac: press cmd + space and search for terminal then press enter. A small window should open.
 
-For Windows: After installing git bash you can right click on your Desktop and press Git Bash here, or press the start button followed by search, and search for git bash.
+   For Windows: After installing git bash you can right click on your Desktop and press Git Bash here, or press 
+   the start button followed by search, and search for git bash.
 
 2. Create or go to the desired folder where you want the program to be stored locally. For example, C/programfiles/here
 
@@ -21,7 +22,7 @@ For Windows: After installing git bash you can right click on your Desktop and p
 
 4. In console *type* **cd** to change the directory: for example cd go/src/github.com/Nosp1/IS-123/dnd/. 
    
-Note that you can use Tab: to auto-complete sentences for easier navigation using git.
+   Note that you can use Tab: to auto-complete sentences for easier navigation using git.
 
 5. In the desired directory type: **git clone** https://github.com/Nosp1/Dnd/. To clone this repository.
 
