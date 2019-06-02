@@ -3,7 +3,11 @@
 The current version of StoryTeller supports *two* backgrounds: *Acolyte* and *Criminal*.
 
 ## Acolyte
-The acolyte needs to choose which gods to worship 
+The acolyte can currently choose between these gods to worship.
+Feature: Shelter of the Faithful.
+Provides proficiency in these skills: Religion & Insight
+Equipment: To come at a later time.
+ 
 
 Gods |
 -----|
