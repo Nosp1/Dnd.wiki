@@ -4,6 +4,7 @@ To better aid you in aiding us, we´ve set up this guide for you to follow so th
 
 ## Custom Content
 If you wish to contribute with custom content: E.g., new roles (classes), races or backgrounds you can send us an email to this address: Trymstaur@hotmail.com with this format:
+
 Subject: StoryTeller; new Feature
 
 ### Introduction
