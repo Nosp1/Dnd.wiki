@@ -11,7 +11,7 @@ Provides proficiency in these skills: Religion & Insight
 
 Equipment: To come at a later time.
 
-The acolyte can currently choose between these gods to worship.
+The acolyte can currently choose between these gods to worship:
  
 
 Gods |
