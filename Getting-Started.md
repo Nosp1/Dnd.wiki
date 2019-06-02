@@ -1,7 +1,14 @@
+## To Contribute or otherwise use this software follow the steps below:
 
-If you do not have Java installed, download it here
+## Install Java
+StoryTeller requires java to be installed in order to run it.
+If you do not have Java installed, download it [here](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
-Install Git Bash, see how here for Mac and Windows 10 here
+
+## Git Bash
+We have used Git for Version control and you will need to install that to download the project. 
+Install Git Bash, see how [here.](https://hackernoon.com/install-git-on-mac-a884f0c9d32c) for Mac
+and for Windows 10 [here.](https://liveoncode.com/installing-gitbash-on-windows-10/)
 
 Open Terminal For Mac: press cmd + space and search for terminal then press enter. A small window should open.
 
@@ -25,3 +32,6 @@ In that folder, you should find a Main.class file.
 Type java Main in the terminal window to run it.
 
 Your Terminal should now run the character creator.
+
+## To contribute
+Check out our how-to contribute page or click [here](https://github.com/Nosp1/Dnd/wiki/Contributions-guide), if you are interested in how you can contribute.
