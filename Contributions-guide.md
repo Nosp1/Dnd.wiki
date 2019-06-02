@@ -35,4 +35,5 @@ If you find a part of the software lacking, check whether an issue is already po
 
 ### Adding content
 We greatly appreciate any additional content provided. If you want a feature added to the software, follow the above steps and do a pull request to merge with our current version of the software.
-### Any pull requests should contain properly documented code and functionality. 
+
+#### Any pull requests should contain properly documented code and functionality. 
