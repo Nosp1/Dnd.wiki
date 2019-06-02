@@ -6,14 +6,14 @@ To better aid you in aiding us, we´ve set up this guide for you to follow so th
 If you wish to contribute with custom content: E.g., new roles (classes), races or backgrounds you can send us an email to this address: Trymstaur@hotmail.com with this format:
 Subject: StoryTeller; new Feature
 
-### Introduction:
+### Introduction
 Containing a brief explanation of your custom content
 
 ### Type of content: Is it a race, role or background?
 
-#### Name of the content type: (*Race name:*, *role name:* *Background name:*)
+#### Name of the content type (*Race name:*, *role name:* *Background name:*)
 
-#### Features of the content:
+#### Features of the content
 
 1. Stats it increases: if any
 2. Languages it adds: if any
@@ -22,16 +22,16 @@ Containing a brief explanation of your custom content
 5. Tools it has: if any
 6. The equipment it gives: if any
 
+## Code contributions
+Before you can contribute be sure to have all the necessary [tools](https://github.com/Nosp1/Dnd/wiki/Getting-Started).
 
+### Fork and Clone
+First fork the repository and type: git clone https://github.com/Nosp1/Dnd.git in the terminal window. Open the files in a suitable IDE of your choice and look around.
 
-
-## Fork and Clone
-First fork the repository and type: git clone https://github.com/Nosp1/Dnd.git in the terminal window. Open the files in a suitable IDE and look around.
-
-## Familiarize yourself with the content
+### Familiarize yourself with the content
 It´s a good idea to familiarize yourself with the files provided to ensure that you are not doing duplicate work.
-If you find a part of the software lacking, check whether an issue is already posted regarding this issue.
+If you find a part of the software lacking, check whether an issue is already posted regarding this issue before posting your own.
 
-## Adding content
+### Adding content
 We greatly appreciate any additional content provided. If you want a feature added to the software, follow the above steps and do a pull request to merge with our current version of the software.
 ### Any pull requests should contain properly documented code and functionality. 
