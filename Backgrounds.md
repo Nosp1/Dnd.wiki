@@ -3,6 +3,7 @@
 The current version of StoryTeller supports *two* backgrounds: *Acolyte* and *Criminal*.
 
 ## Acolyte
+The acolyte needs to choose which gods to worship 
 
 Gods |
 -----|
