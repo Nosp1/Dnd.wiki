@@ -13,13 +13,13 @@ If you are new to the Roleplaying games genre we suggest to read about it [here]
 
 # Rough development path
 1.	Create a rough outline of all aspects that go into creating a character. (done)
-2.	Create the command-line interface. (complete, can currently make simple characters)
-3.	Set up a GitHub repository that will enable people to contribute. (In the works)
+2.	Create the command-line interface. (done)
+3.	Set up a GitHub repository that will enable people to contribute. (Done)
 4.      Add simple translation file to enable people to easily translate the project from the native language
-        English. (Done. Support English natively.)
-6.	Research the appropriate licensing: As Dungeons and Dragons is under the OGL. Open-gaming-license. (Done)
-7.	Further, develop the CLI to further incorporate DnD Features. On top of that list is a Random Background 
-        Story for your character. (Being researched, scheduled for Summer 2019)
+        English. (Done. Supports English natively.)
+6.	Research the appropriate licensing: As Dungeons and Dragons are under the OGL. Open-gaming-license. (Done)
+7.	Further, develop the CLI to further incorporate DnD Features. On top of that list is a Random background 
+        story for your character. (Being researched, scheduled for Summer 2019)
 
 
 # Future improvements:
