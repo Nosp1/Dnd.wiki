@@ -1,13 +1,14 @@
 Welcome to the wiki!
-This is a project for one of the courses at the University of Agder (Uia) due Spring 2019. 
-#  DnD Char-gen
+This is an open source project for one of the courses at the University of Agder (Uia) due Spring 2019.
+We are two students at the University of Agder who have come together to deliver a free tool for the roleplaying game Dungeons and Dragons. 
+#  StoryTeller
 
 The intent of this project is to make a minimalistic DnD Character Generator. As there are many existing tools out there all-ready, this generators aim is to streamline the character building process and to minimize the information overflow to ease the process of creating characters, especially for new players.
 
 # Group
-[Trym Staurheim](https://github.com/Nosp1)
+[Trym Staurheim](https://github.com/Nosp1) is a first-year student in information-systems at the University of Agder.
 
-[Kevin Antonio Rateni Iatauro](https://github.com/WalkingPizza)
+[Kevin Antonio Rateni Iatauro](https://github.com/WalkingPizza) is an exchange student at the University of Agder.
 
 # Rough development path
 1.	Create a rough outline of all aspects that go into creating a character. (done)
@@ -21,7 +22,7 @@ The intent of this project is to make a minimalistic DnD Character Generator. As
 
 
 # Future improvements:
-If you want to know whats currently being worked on, check it out [here](https://github.com/Nosp1/Dnd/projects) 
+If you want to know what's currently being worked on, check it out [here](https://github.com/Nosp1/Dnd/projects) 
 
  
 
