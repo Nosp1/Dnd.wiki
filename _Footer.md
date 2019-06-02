@@ -1,1 +1,1 @@
-*StoryTeller*, brought to you by [Nosp1](https://github.com/Nosp1) and [WalkingPizza](https://github.com/WalkingPizza).
+*StoryTeller*, brought to you by [Nosp1](https://github.com/Nosp1) and [WalkingPizza](https://github.com/WalkingPizza). If you have any questions or comments regarding this project, please send and email to: Trymerlend@hotmail.no
