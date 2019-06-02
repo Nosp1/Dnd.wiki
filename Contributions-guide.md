@@ -33,7 +33,20 @@ First fork the repository and type: git clone https://github.com/Nosp1/Dnd.git i
 It´s a good idea to familiarize yourself with the files provided to ensure that you are not doing duplicate work.
 If you find a part of the software lacking, check whether an issue is already posted regarding this issue before posting your own.
 
-### Adding content
-We greatly appreciate any additional content provided. If you want a feature added to the software, follow the above steps and do a pull request to merge with our current version of the software.
+#### Issues
+If a particular issue interests you, consider assigning yourself to the issue, check out current issues [here](https://github.com/Nosp1/Dnd/issues).
 
-#### Any pull requests should contain properly documented code and functionality. 
+When posting an issue of your own provide an accurate description of the issue and describe the problem in detail. 
+
+### Adding content
+We greatly appreciate any contributions.
+If you want to add a feature to the software:
+1. fork the repository
+2. clone our repository with ``git clone https://github.com/Nosp1/Dnd.git``
+3. create an upstream remote to your fork by typing
+ git remote add ``<name of remote> <https://github./yourstuffhere/Dnd.get>``
+4. Implement new features or fix issues and push them upstream to your fork with a descriptive commit message.
+5. Issue a pull request with detailed commentary about the changes or new features.
+6. We will then review your additions and release the newly added content or changes with our next version.
+  
+
