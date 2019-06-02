@@ -29,7 +29,7 @@ and for Windows 10 [here.](https://liveoncode.com/installing-gitbash-on-windows-
 You should now have all the files.
 
 ### (Optional) Gitkraken
-If you are unfamiliar with how to use git, we can suggest using [Gitkraken] (https://www.gitkraken.com/) after you have installed git for a more visual version-control tool.  
+If you are unfamiliar with how to use git, we can suggest using [Gitkraken,](https://www.gitkraken.com/) after you have installed git for a more visual version-control tool.  
 
 ### To run the program
 
