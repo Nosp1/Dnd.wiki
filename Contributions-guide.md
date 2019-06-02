@@ -1,4 +1,9 @@
-# To contribute to this project:
+
+Thank you for considering contributing to StoryTeller. 
+To better aid you in aiding us, we´ve set up this guide for you to follow so that you can get insight into how our development process works.
+
+If you wish to contribute with custom contents: character roles (classes), races or custom 
+
 
 ## Fork and Clone
 First fork the repository and type: git clone https://github.com/Nosp1/Dnd.git in the terminal window. Open the files in a suitable IDE and look around.
