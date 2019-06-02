@@ -35,7 +35,7 @@ If you are unfamiliar with how to use git, we can suggest using [Gitkraken,](htt
 
 Now that you have all the files:
 
-1. Navigate to the folder /Dnd/Compiled Program/Production/psychic-couscous/src
+1. Navigate to the folder /Dnd/Compiled Program/Production/psychic-couscous/
 
 2. In that folder, you should find a Main.class file. 
 
